@@ -1,0 +1,6 @@
+{
+  "name": "SafeHer",
+  "description": "A secure, confidential full-stack platform for anonymous workplace harassment reporting, evidence tracking, and empathetic AI-guided support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
